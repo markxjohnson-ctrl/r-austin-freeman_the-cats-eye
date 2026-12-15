@@ -6,6 +6,11 @@ p[epub|type="z3998:signature"]{
 	font-variant: small-caps;
 }
 
-blockquote.inscription {
+blockquote header {
+	display: block;
+	margin-bottom: 1em;
 	text-align: center;
+	font-size: 110%;
+	font-variant: small-caps;
+	font-weight: bold;
 }
