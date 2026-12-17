@@ -15,6 +15,17 @@ blockquote header {
 	font-weight: bold;
 }
 
+blockquote ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+
+blockquote ul li div{	
+  margin-left: 2em;
+  text-indent: -1em;
+}
+
 p.inscription {
 	text-indent: 0;
 	text-align: center;
