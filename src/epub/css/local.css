@@ -14,3 +14,8 @@ blockquote header {
 	font-variant: small-caps;
 	font-weight: bold;
 }
+
+p.inscription {
+	text-indent: 0;
+	text-align: center;
+}
