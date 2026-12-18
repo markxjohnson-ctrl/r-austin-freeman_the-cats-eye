@@ -2,31 +2,30 @@
 @namespace epub "http://www.idpf.org/2007/ops";
 
 p[epub|type="z3998:signature"]{
-	text-align: right;
 	font-variant: small-caps;
+	text-align: right;
 }
 
-blockquote header {
+blockquote header{
 	display: block;
-	margin-bottom: 1em;
-	text-align: center;
 	font-size: 110%;
 	font-variant: small-caps;
 	font-weight: bold;
-}
-
-blockquote ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-
-blockquote ul li div{	
-  margin-left: 2em;
-  text-indent: -1em;
-}
-
-p.inscription {
-	text-indent: 0;
+	margin-bottom: 1em;
 	text-align: center;
+}
+
+blockquote ul{
+	list-style-type: none;
+	padding: 0;
+}
+
+blockquote ul li div{
+	margin-left: 2em;
+	text-indent: -1em;
+}
+
+p.inscription{
+	text-align: center;
+	text-indent: 0;
 }
