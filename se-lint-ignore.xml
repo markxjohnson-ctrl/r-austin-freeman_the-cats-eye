@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<se-lint-ignore>
+	<file path="chapter-19.xhtml">
+		<ignore code="t-003">
+			<line>106</line>
+			<reason> closing ” is in following paragraph.</reason>
+		</ignore>
+	</file>
+</se-lint-ignore>
